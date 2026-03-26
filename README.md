@@ -6,14 +6,86 @@ Comprehensive collection of skills for source code analysis, static analysis, co
 
 This directory contains cloned source repositories of popular skills for study and reference:
 
-| Repository | Description | Path |
-|------------|-------------|------|
-| `obra/superpowers` | 40.8K installs - Comprehensive development workflow skills | `superpowers/` |
-| `aj-geddes/useful-ai-prompts` | Static code analysis prompts | `useful-ai-prompts/` |
-| `steipete/clawdis` | 679 installs - Source code coding agent | `clawdis/` |
-| `sickn33/antigravity-awesome-skills` | 488 installs - Production code audit | `antigravity-awesome-skills/` |
-| `semgrep/skills` | 423 installs - Code security patterns | `skills/` |
-| `solatis/claude-config` | 221 installs - Codebase analysis | `claude-config/` |
+| Repository | Path |
+|------------|------|
+| `superpowers` (obra/superpowers) | `superpowers/` |
+| `useful-ai-prompts` (aj-geddes) | `useful-ai-prompts/` |
+| `clawdis` (steipete) | `clawdis/` |
+| `antigravity-awesome-skills` (sickn33) | `antigravity-awesome-skills/` |
+| `semgrep/skills` | `skills/` |
+| `claude-config` (solatis) | `claude-config/` |
+| `low-level-dev-skills` (mohitmishra786) | `low-level-dev-skills/` |
+| `claude-code-skills` (levnikolaevich) | `claude-code-skills/` |
+| `agents` (wshobson) | `agents/` |
+| `everything-claude-code` (affaan-m) | `everything-claude-code/` |
+| `turso` (tursodatabase) | `turso/` |
+| `agentic-qe` (proffesor-for-testing) | `agentic-qe/` |
+| `claude-plugins` (laurigates) | `claude-plugins/` |
+| `awesome-copilot` (github) | `awesome-copilot/` |
+| `ai-agent-skills` (skillcreatorai) | `ai-agent-skills/` |
+| `claude-ctx-plugin` (nickcrew) | `claude-ctx-plugin/` |
+| `reverse-engineering-assistant` (cyberkaida) | `reverse-engineering-assistant/` |
+| `claude-code-agents` (pfangueiro) | `claude-code-agents/` |
+| `agent-studio` (oimiragieo) | `agent-studio/` |
+| `cc10x` (romiluz13) | `cc10x/` |
+| `claude-skills` (secondsky) | `claude-skills/` |
+| `awesome-llvm-security` (gmh5225) | `awesome-llvm-security/` |
+| `awesome-dfir-skills` (tsale) | `awesome-dfir-skills/` |
+| `agent_flywheel_clawdbot_skills_and_integrations` | `agent_flywheel_clawdbot_skills_and_integrations/` |
+| `terraphim-skills` (terraphim) | `terraphim-skills/` |
+| `agent-skills` (intellectronica) | `agent-skills/` |
+| `agentifind` | `agentifind/` |
+| `agents` (otrebu) | `otrebu-agents/` |
+| `arkhe-claude-plugins` (joaquimscosta) | `arkhe-claude-plugins/` |
+| `asi` (plurigrid) | `asi/` |
+| `astronomer-agents` | `astronomer-agents/` |
+| `autumnsgrove-groveengine` | `autumnsgrove-groveengine/` |
+| `avivk5498-agentifind` | `avivk5498-agentifind/` |
+| `bgauryy-octocode-mcp` | `bgauryy-octocode-mcp/` |
+| `abpai-skills` | `abpai-skills/` |
+| `andurilcode-skills` | `andurilcode-skills/` |
+| `aradotso-trending-skills` | `aradotso-trending-skills/` |
+| `communitytools` (transilienceai) | `communitytools/` |
+| `comprehend` (johnwbyrd) | `comprehend/` |
+| `ddunnock-claude-plugins` | `ddunnock-claude-plugins/` |
+| `dify` (langgenius) | `dify/` |
+| `groveengine` (autumnsgrove) | `groveengine/` |
+| `han` (thebushidocollective) | `han/` |
+| `haroutkhac-code-comprehension-quiz` | `haroutkhac-code-comprehension-quiz/` |
+| `helderberto-skills` | `helderberto-skills/` |
+| `hungv47-strategy-skills` | `hungv47-strategy-skills/` |
+| `jd-opensource-joysafeter` | `jd-opensource-joysafeter/` |
+| `jeffallan-claude-skills` | `jeffallan-claude-skills/` |
+| `jk-0001-skills` | `jk-0001-skills/` |
+| `joaquimscosta-arkhe-claude-plugins` | `joaquimscosta-arkhe-claude-plugins/` |
+| `joysafeter` (jd-opensource) | `joysafeter/` |
+| `kastalien-thoughtbox-dot-claude` | `kastalien-thoughtbox-dot-claude/` |
+| `laststance-skills` | `laststance-skills/` |
+| `latestaiagents-agent-skills` | `latestaiagents-agent-skills/` |
+| `letta-ai-skills` | `letta-ai-skills/` |
+| `lore` (skogai) | `lore/` |
+| `massgen` | `massgen/` |
+| `octocode-mcp` (bgauryy) | `octocode-mcp/` |
+| `open-circle-valibot` | `open-circle-valibot/` |
+| `plurigrid-asi` | `plurigrid-asi/` |
+| `qedgen-solana-skills` | `qedgen-solana-skills/` |
+| `robzolkos-zolkos-agent-skills` | `robzolkos-zolkos-agent-skills/` |
+| `rustfs-rustfs` | `rustfs-rustfs/` |
+| `se-dev-skills` (viktor-ferenczi) | `se-dev-skills/` |
+| `skogai-lore` | `skogai-lore/` |
+| `solana-skills` (qedgen) | `solana-skills/` |
+| `strategy-skills` (hungv47) | `strategy-skills/` |
+| `thebushidocollective-han` | `thebushidocollective-han/` |
+| `thoughtbox-dot-claude` (kastalien) | `thoughtbox-dot-claude/` |
+| `transilienceai-communitytools` | `transilienceai-communitytools/` |
+| `trending-skills` (aradotso) | `trending-skills/` |
+| `trotsky1997-my-claude-agent-skills` | `trotsky1997-my-claude-agent-skills/` |
+| `valibot` (open-circle) | `valibot/` |
+| `viktor-ferenczi-se-dev-skills` | `viktor-ferenczi-se-dev-skills/` |
+| `wondelai-skills` | `wondelai-skills/` |
+| `zolkos-agent-skills` (robzolkos) | `zolkos-agent-skills/` |
+
+**Total: 80 skill repositories cloned**
 
 ## 📊 Top 10 Most Popular Skills
 
