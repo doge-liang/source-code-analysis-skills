@@ -1,0 +1,7 @@
+# Exclude cloned skill repos - they are tracked separately
+superpowers/
+useful-ai-prompts/
+clawdis/
+antigravity-awesome-skills/
+skills/
+claude-config/

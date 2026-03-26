@@ -2,6 +2,19 @@
 
 Comprehensive collection of skills for source code analysis, static analysis, code review, and code quality auditing.
 
+## 📁 Downloaded Skill Repositories
+
+This directory contains cloned source repositories of popular skills for study and reference:
+
+| Repository | Description | Path |
+|------------|-------------|------|
+| `obra/superpowers` | 40.8K installs - Comprehensive development workflow skills | `superpowers/` |
+| `aj-geddes/useful-ai-prompts` | Static code analysis prompts | `useful-ai-prompts/` |
+| `steipete/clawdis` | 679 installs - Source code coding agent | `clawdis/` |
+| `sickn33/antigravity-awesome-skills` | 488 installs - Production code audit | `antigravity-awesome-skills/` |
+| `semgrep/skills` | 423 installs - Code security patterns | `skills/` |
+| `solatis/claude-config` | 221 installs - Codebase analysis | `claude-config/` |
+
 ## 📊 Top 10 Most Popular Skills
 
 | Rank | Skill | Installs | Function |
