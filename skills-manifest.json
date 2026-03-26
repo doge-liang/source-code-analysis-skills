@@ -1,0 +1,175 @@
+{
+  "name": "source-code-analysis-skills",
+  "description": "Comprehensive collection of skills for source code analysis, static analysis, code review, and code quality auditing",
+  "version": "1.0.0",
+  "skills": [
+    {
+      "name": "systematic-debugging",
+      "repo": "obra/superpowers",
+      "installs": 40800,
+      "category": "debugging",
+      "command": "npx skills add obra/superpowers@systematic-debugging -g -y"
+    },
+    {
+      "name": "requesting-code-review",
+      "repo": "obra/superpowers",
+      "installs": 32400,
+      "category": "code-review",
+      "command": "npx skills add obra/superpowers@requesting-code-review -g -y"
+    },
+    {
+      "name": "codebase-search",
+      "repo": "supercent-io/skills-template",
+      "installs": 10900,
+      "category": "code-search",
+      "command": "npx skills add supercent-io/skills-template@codebase-search -g -y"
+    },
+    {
+      "name": "pattern-detection",
+      "repo": "supercent-io/skills-template",
+      "installs": 10500,
+      "category": "code-search",
+      "command": "npx skills add supercent-io/skills-template@pattern-detection -g -y"
+    },
+    {
+      "name": "code-refactoring",
+      "repo": "supercent-io/skills-template",
+      "installs": 11900,
+      "category": "refactoring",
+      "command": "npx skills add supercent-io/skills-template@code-refactoring -g -y"
+    },
+    {
+      "name": "debugging",
+      "repo": "supercent-io/skills-template",
+      "installs": 10800,
+      "category": "debugging",
+      "command": "npx skills add supercent-io/skills-template@debugging -g -y"
+    },
+    {
+      "name": "code-review",
+      "repo": "supercent-io/skills-template",
+      "installs": 12500,
+      "category": "code-review",
+      "command": "npx skills add supercent-io/skills-template@code-review -g -y"
+    },
+    {
+      "name": "code-review-analysis",
+      "repo": "aj-geddes/useful-ai-prompts",
+      "installs": 1600,
+      "category": "static-analysis",
+      "command": "npx skills add aj-geddes/useful-ai-prompts@code-review-analysis -g -y"
+    },
+    {
+      "name": "coding-agent",
+      "repo": "steipete/clawdis",
+      "installs": 679,
+      "category": "source-code",
+      "command": "npx skills add steipete/clawdis@coding-agent -g -y"
+    },
+    {
+      "name": "plankton-code-quality",
+      "repo": "affaan-m/everything-claude-code",
+      "installs": 795,
+      "category": "code-quality",
+      "command": "npx skills add affaan-m/everything-claude-code@plankton-code-quality -g -y"
+    },
+    {
+      "name": "production-code-audit",
+      "repo": "sickn33/antigravity-awesome-skills",
+      "installs": 488,
+      "category": "static-analysis",
+      "command": "npx skills add sickn33/antigravity-awesome-skills@production-code-audit -g -y"
+    },
+    {
+      "name": "code-security",
+      "repo": "semgrep/skills",
+      "installs": 423,
+      "category": "code-search",
+      "command": "npx skills add semgrep/skills@code-security -g -y"
+    },
+    {
+      "name": "static-analysis",
+      "repo": "mohitmishra786/low-level-dev-skills",
+      "installs": 295,
+      "category": "static-analysis",
+      "command": "npx skills add mohitmishra786/low-level-dev-skills@static-analysis -g -y"
+    },
+    {
+      "name": "codebase-analysis",
+      "repo": "solatis/claude-config",
+      "installs": 221,
+      "category": "codebase-analysis",
+      "command": "npx skills add solatis/claude-config@codebase-analysis -g -y"
+    },
+    {
+      "name": "ln-624-code-quality-auditor",
+      "repo": "levnikolaevich/claude-code-skills",
+      "installs": 228,
+      "category": "code-quality",
+      "command": "npx skills add levnikolaevich/claude-code-skills@ln-624-code-quality-auditor -g -y"
+    },
+    {
+      "name": "static-code-analysis",
+      "repo": "aj-geddes/useful-ai-prompts",
+      "installs": 217,
+      "category": "static-analysis",
+      "command": "npx skills add aj-geddes/useful-ai-prompts@static-code-analysis -g -y"
+    },
+    {
+      "name": "mgrep-code-search",
+      "repo": "intellectronica/agent-skills",
+      "installs": 237,
+      "category": "code-search",
+      "command": "npx skills add intellectronica/agent-skills@mgrep-code-search -g -y"
+    },
+    {
+      "name": "code-quality",
+      "repo": "tursodatabase/turso",
+      "installs": 727,
+      "category": "code-quality",
+      "command": "npx skills add tursodatabase/turso@code-quality -g -y"
+    },
+    {
+      "name": "ln-620-codebase-auditor",
+      "repo": "levnikolaevich/claude-code-skills",
+      "installs": 191,
+      "category": "static-analysis",
+      "command": "npx skills add levnikolaevich/claude-code-skills@ln-620-codebase-auditor -g -y"
+    },
+    {
+      "name": "ln-626-dead-code-auditor",
+      "repo": "levnikolaevich/claude-code-skills",
+      "installs": 196,
+      "category": "static-analysis",
+      "command": "npx skills add levnikolaevich/claude-code-skills@ln-626-dead-code-auditor -g -y"
+    },
+    {
+      "name": "ast-grep-code-analysis",
+      "repo": "zenobi-us/dotfiles",
+      "installs": 60,
+      "category": "code-search",
+      "command": "npx skills add zenobi-us/dotfiles@ast-grep-code-analysis -g -y"
+    },
+    {
+      "name": "ctf-rev",
+      "repo": "cyberkaida/reverse-engineering-assistant",
+      "installs": 121,
+      "category": "codebase-analysis",
+      "command": "npx skills add cyberkaida/reverse-engineering-assistant@ctf-rev -g -y"
+    },
+    {
+      "name": "code-explanation",
+      "repo": "nickcrew/claude-ctx-plugin",
+      "installs": 74,
+      "category": "codebase-analysis",
+      "command": "npx skills add nickcrew/claude-ctx-plugin@code-explanation -g -y"
+    },
+    {
+      "name": "deep-read",
+      "repo": "pfangueiro/claude-code-agents",
+      "installs": 15,
+      "category": "codebase-analysis",
+      "command": "npx skills add pfangueiro/claude-code-agents@deep-read -g -y"
+    }
+  ]
+}
